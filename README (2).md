@@ -4,7 +4,7 @@
 **Author:** Aya Hasan (Student ID: 202600097)
 **School:** School of Engineering, The Knowledge Hub Universities (Coventry University)
 **Language:** Python 3
-**Repo link:** 
+**Repo link:** https://github.com/ayae2608-blip/Milestones
 
 ---
 
@@ -38,7 +38,7 @@ The Student Grade Management System is a Python application that helps teachers 
 
 - Manage student records (name, ID, grades, and student type and if they are a graduate we add a program title otherwise we add their major ).
 - Enter and process grades, accepting only valid values from 0 to 100.
-- Calculate each student's average grade and final grade.
+- Calculate each student's average grade and final grade as letters from F to A.
 - Store and retrieve data using a text file, handling errors safely.
 - Apply software development practices: object-oriented programming, testing, version control, documentation, and deployment.
 
@@ -177,7 +177,7 @@ The system follows an object-oriented design with one base class and two subclas
 3. Move into the project folder:
    
    ```bash
-   cd [FILL IN: repo-name]
+   cd [Milestones]
    ```
 
 4. Install dependencies (skip if there are none):
@@ -205,8 +205,13 @@ The system follows an object-oriented design with one base class and two subclas
 **Example session**
 
 ```
-[FILL IN: paste a short sample of your program's real output here]
+<img width="1084" height="677" alt="Displayed Info" src="https://github.com/user-attachments/assets/b2dac798-799b-4298-b389-0f0096d5e11b" />
+
 ```
+Here when the editor choses to add a student the program first asks whether this student is Grad or Undergrad and then name and Id are inserted, grades are then added according the student id the program calculates avarage and shows all students data when display info is pressed. 
+
+
+
 
 **[FILL IN]** Add screenshots of the program running, for example: `![Main menu](screenshots/menu.png)`
 
