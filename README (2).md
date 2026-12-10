@@ -36,7 +36,7 @@ The Student Grade Management System is a Python application that helps teachers 
 
 ## Objectives
 
-- Manage student records (name, ID, grades, and student type).
+- Manage student records (name, ID, grades, and student type and if they are a graduate we add a program title otherwise we add their major ).
 - Enter and process grades, accepting only valid values from 0 to 100.
 - Calculate each student's average grade and final grade.
 - Store and retrieve data using a text file, handling errors safely.
@@ -58,9 +58,9 @@ The Student Grade Management System is a Python application that helps teachers 
 
 **Software**
 
-- Python **[FILL IN: version, e.g. 3.11]**
+- Python **[python3.15.exe]**
 - Git
-- **[FILL IN: libraries, or "No external libraries (standard library only)"]**
+- **No external libraries are required (only the standard library modules os to check whether a file exists, and delete the temporary test file so no leftovers are kept, unittest to test the validating values of grades ).**
 
 **Hardware (deployment)**
 
