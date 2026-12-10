@@ -27,7 +27,8 @@
 
 ## Project Description
 
-The Student Grade Management System is a Python application that helps teachers manage student records. A teacher can add students, enter their grades, calculate averages and grade results, sort students by performance, and save and retrieve records from a file. The system is built with object-oriented programming and is deployed on a Raspberry Pi and once its ran the below options will be shown.
+The Student Grade Management System is a Python application that helps teachers manage student records. A teacher can add students, enter their grades, calculate averages and grade results, sort students by performance, and save and retrieve records from a file. The system is built with object-oriented programming and is deployed on a Raspberry Pi and once its ran the below options will be shown.  <img width="1920" height="1080" alt="Terminal of the System" src="https://github.com/user-attachments/assets/225ea291-216d-4f13-ba77-ea1576cf1f43" />
+
 
 
 
