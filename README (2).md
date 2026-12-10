@@ -228,9 +228,10 @@ python3 -m unittest main.py
 | 4   | File containing student information   | Records are read correctly                                                        |
 | 5   | Missing file                          | The program does not crash and shows a clear message                              |
 
-**Results:** **[FILL IN: e.g. "All 5 tests passed"]**
+**Results:** **[FILL IN: e.g. "All 6 tests passed"]**
 
-**[FILL IN]** Add a screenshot of the test output.
+<img width="1119" height="942" alt="image" src="https://github.com/user-attachments/assets/09d4cd84-c219-4cb4-93b4-8b7d4638c320" />
+
 
 ## Deployment on Raspberry Pi
 
@@ -250,11 +251,11 @@ These steps take a fresh Raspberry Pi to a working application.
 3. **Get the code.**
    
    ```bash
-   git clone https://github.com/[FILL IN: your-username]/[FILL IN: repo-name].git
-   cd [FILL IN: repo-name]
+   git clone https://github.com/[Aya Abdelhady]/[Milestones].git
+   cd [Milestones]
    ```
 
-4. **Install dependencies** (skip if none).
+4. **Install dependencies** (this step can be skipped if none).
    
    ```bash
    pip install -r requirements.txt
@@ -282,8 +283,8 @@ These steps take a fresh Raspberry Pi to a working application.
 
 ## Development Process (Version Control)
 
-The project was developed in milestones, and the code was committed to GitHub after each milestone. The commit history shows how the system was built step by step.
+The project was developed in milestones, and the code was committed to GitHub as 2 important files ; the first one is main.py that holds all the code of the program and student test file to test all the 6 tests as previously mentioned. The commit history shows how the system was built step by step.
 
 ## Declaration of AI Use
 
-I declare that Generative AI was used to support [state purpose,and to state what the exact steps to be applied on a real Raspberry Pi so that the online Linux online simulator was used, to ensure the code logic is proper and to better enhance the formatting of the README file ]. The use of AI-generated content did not exceed 40% of the submitted work. I have independently reviewed and verified all technical content, sources, references, calculations, engineering decisions, and submitted work.
+I declare that Generative AI was used to support [state purpose,and to state what the exact steps to be applied on a real Raspberry Pi as Linux online simulator was used instead of a real RasPberry, to ensure the code logic is proper and to better enhance the formatting of the README file ]. The use of AI-generated content did not exceed 40% of the submitted work. I have independently reviewed and verified all technical content, sources, references, calculations, engineering decisions, and submitted work.
