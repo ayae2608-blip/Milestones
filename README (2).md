@@ -94,8 +94,8 @@ The Student Grade Management System is a Python application that helps teachers 
    ```
 4. **Download the project:**
    ```bash
-   git clone https://github.com/ayae2608-blip/Milestones.git
-   cd Milestones
+   git clone https://github.com/(YOUR USER EMAIL)-blip/(Your REPO NAME).git
+   cd REPO NAME
    ```
 5. **Run the application:**
    ```bash
@@ -108,7 +108,7 @@ The Student Grade Management System is a Python application that helps teachers 
    - Exit (option 0), run the program again, and retrieve records (option 6). The saved student should appear.
 7. **Run the tests:**
    ```bash
-   python3 -m unittest main.py
+   python3 -m unittest test_student
    ```
    The output should show `Ran 5 tests` and `OK`.
 
@@ -162,7 +162,7 @@ The system follows an object-oriented design with one base class and two subclas
 | `save_students(students, filename)` | Writes student records to a text file; the file is closed properly           |
 | `read_students(filename)`           | Reads student records from a file; returns safely if the file does not exist |
 
-**[FILL IN]** Adjust names, parameters, and the grading scale (for example, A/B/C boundaries) to match your actual code.
+
 
 ## Installation
 
