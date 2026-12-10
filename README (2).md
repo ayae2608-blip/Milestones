@@ -282,9 +282,6 @@ These steps take a fresh Raspberry Pi to a working application.
    python3 -m unittest main.py
    ```
 
-**[FILL IN]** Add a photo or screenshot of the application running on the Raspberry Pi.
-
-**[FILL IN: optional]** Note any problems you hit on the Pi and how you fixed them.
 
 ## Development Process (Version Control)
 
@@ -292,4 +289,4 @@ The project was developed in milestones, and the code was committed to GitHub af
 
 ## Declaration of AI Use
 
-I declare that Generative AI was used to support [state purpose,and to state what the exact steps to be applied on a real Raspberry Pi so that the online Linux online simulator was used and to ensure the code logic is proper]. The use of AI-generated content did not exceed 40% of the submitted work. I have independently reviewed and verified all technical content, sources, references, calculations, engineering decisions, and submitted work.
+I declare that Generative AI was used to support [state purpose,and to state what the exact steps to be applied on a real Raspberry Pi so that the online Linux online simulator was used, to ensure the code logic is proper and to better enhance the formatting of the README file ]. The use of AI-generated content did not exceed 40% of the submitted work. I have independently reviewed and verified all technical content, sources, references, calculations, engineering decisions, and submitted work.
