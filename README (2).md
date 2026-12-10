@@ -209,8 +209,10 @@ Here when the editor chooses to add a student the program first asks whether thi
 
 
 
+ <img width="556" height="941" alt="image" src="https://github.com/user-attachments/assets/4d9dfcd5-903f-49f8-a012-0e18158faa54" />
 
-**[FILL IN]** Add screenshots of the program running, for example: `![Main menu](screenshots/menu.png)`
+ and here the `Grades_sort(students)`  and `save_students(students, filename)` were tested
+`
 
 ## Testing
 
@@ -228,7 +230,7 @@ python3 -m unittest main.py
 | 4   | File containing student information   | Records are read correctly                                                        |
 | 5   | Missing file                          | The program does not crash and shows a clear message                              |
 
-**Results:** **[FILL IN: e.g. "All 6 tests passed"]**
+**Results:** **[ "All 5 tests passed"]**
 
 <img width="1119" height="942" alt="image" src="https://github.com/user-attachments/assets/09d4cd84-c219-4cb4-93b4-8b7d4638c320" />
 
