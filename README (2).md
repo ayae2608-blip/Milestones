@@ -5,6 +5,8 @@
 **School:** School of Engineering, The Knowledge Hub Universities (Coventry University)
 **Language:** Python 3
 **Repo link:** https://github.com/ayae2608-blip/Milestones
+**What the repo is including:** main.py with the final code with no inputs, test_student to use the unittest easily and the milestones for ferther review.
+
 
 ---
 
@@ -285,7 +287,7 @@ These steps take a fresh Raspberry Pi to a working application.
 
 ## Development Process (Version Control)
 
-The project was developed in milestones, and the code was committed to GitHub as 2 important files ; the first one is main.py that holds all the code of the program and student test file to test all the 5 tests as previously mentioned and the milestone codes seperately. The commit history shows how the system was built step by step.
+The project was developed in milestones, and the code was committed to GitHub as 2 important files ; the first one is main.py that holds all the code of the program and student test file to test all the 5 tests as previously mentioned and all the milestones code seperately after they have been reviewed and errors were corrected. The commit history shows how the system was built step by step.
 
 ## Declaration of AI Use
 
