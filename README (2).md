@@ -203,11 +203,8 @@ The system follows an object-oriented design with one base class and two subclas
    - **Display and sort:** shows student information and the ranking by average.
 
 **Example session**
+<img width="1084" height="677" alt="Screenshot (58)" src="https://github.com/user-attachments/assets/44723ffb-83e9-4d00-ab5b-0698d21aabec" />
 
-```
-<img width="1084" height="677" alt="Screenshot (58)" src="https://github.com/user-attachments/assets/7911240c-86ba-48a3-8d3f-2d1b96bd0dc5" />
-
-```
 Here when the editor chooses to add a student the program first asks whether this student is Grad or Undergrad and then name and Id are inserted, grades are then added according the student id the program calculates avarage and shows all students data when display info is pressed. 
 
 
