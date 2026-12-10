@@ -4,6 +4,7 @@
 **Author:** Aya Hasan (Student ID: 202600097)
 **School:** School of Engineering, The Knowledge Hub Universities (Coventry University)
 **Language:** Python 3
+**Repo link:** 
 
 ---
 
@@ -113,14 +114,7 @@ The Student Grade Management System is a Python application that helps teachers 
 
 Saved records are stored in `students.txt` in the project folder, so always run the program from that folder.
 
-## Repository Structure
 
-```
-student-grade-management-system/
-├── main.py
-├── students.txt
-└── README.md
-```
 
 ## System Description
 
@@ -131,6 +125,7 @@ The system follows an object-oriented design with one base class and two subclas
 - A sorting method orders students by average grade.
 - File methods save student records to a text file and read them back.
 - The user interface lets a teacher add a student, enter grades, save records, and retrieve records.
+- unittesing was used to make sure of all of thhe following (
 
 **Data flow:** the teacher enters data in the interface, the data is stored in `Student` objects, the objects can be processed (average, grade, sort), and the records are saved to or loaded from the text file.
 
