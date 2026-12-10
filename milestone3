@@ -1,0 +1,49 @@
+class Student:
+    def __init__(self, name, student_id):
+        self.name = name
+        self.student_id = student_id
+        self.__grade = []
+
+    def add_grade(self, grade):
+        if isinstance(grade, bool) or not isinstance(grade, (int, float)):
+            raise TypeError("Grade must be numeric")
+        if not 0 <= grade <= 100:
+            raise ValueError("Grade must be between 0 and 100")
+        self.__grade.append(grade)
+
+    def get_grade(self):
+        return list(self.__grade)
+
+    def calculate_average(self):
+        if len(self.__grade) == 0:
+            return 0.0
+        return sum(self.__grade) / len(self.__grade)
+
+    def calculate_grade(self):
+        if len(self.__grade) == 0:
+            return "N/A"
+        average = self.calculate_average()
+        if average >= 90:
+            return "A"
+        elif average >= 80:
+            return "B"
+        elif average >= 70:
+            return "C"
+        elif average >= 60:
+            return "D"
+        else:
+            return "F"
+
+    def display_info(self):
+        print(f"Name: {self.name}")
+        print(f"ID: {self.student_id}")
+        print(f"Grades: {self.get_grade()}")
+        print(f"Average: {self.calculate_average()}")
+        print(f"Letter grade: {self.calculate_grade()}")
+
+
+student1 = Student("Aya", "315246")
+student1.add_grade(90)
+student1.add_grade(98)
+student1.add_grade(92)
+student1.display_info()

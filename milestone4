@@ -1,0 +1,30 @@
+class Student:
+     def __init__(self, name, student_id):
+         self.name = name
+         self.student_id = student_id
+         self.grade = []
+
+     def display_info(self):
+         print("Student Name:", self.name)
+         print("Student ID:", self.student_id)
+         print("Grades:", self. grade)
+
+class undergrad(Student):
+     def __init__(self, name, student_id, major):
+         super().__init__(name, student_id)
+         self.major = major
+         
+     def display_info(self):
+         print("Student Type: undergraduate")
+         super().display_info()
+         print("Major:", self.major)
+        
+class grad(Student):
+     def __init__(self, name, student_id,  program_title ):
+         super().__init__(name, student_id)
+         self. program_title  =  program_title 
+         
+     def display_info(self):
+         print("Student Type: graduate")
+         super().display_info()
+         print(" program_title :", self. program_title )        

@@ -1,0 +1,103 @@
+# Milestones 1 and 3
+class Student:
+    def __init__(self, name, student_id):
+        self.name = name
+        self.student_id = student_id
+        self.__grades = []
+
+    def get_grades(self):
+        return self.__grades
+
+    def add_grades(self, grade):
+        if 0 <= grade <= 100:
+            self.__grades.append(grade)
+        else:
+            print("Invalid grade:", grade, "- must be between 0 and 100")
+
+    def calculate_average(self):
+        if len(self.__grades) == 0:
+            return 0
+        return sum(self.__grades) / len(self.__grades)
+
+    def calculate_grade(self):
+        avg = self.calculate_average()
+        if avg >= 70:
+            return "A"
+        elif avg >= 60:
+            return "B"
+        elif avg >= 50:
+            return "C"
+        elif avg >= 40:
+            return "D"
+        else:
+            return "F"
+
+    def display_info(self):
+        print("Name:", self.name)
+        print("ID:", self.student_id)
+        print("Grades:", self.get_grades())
+        print("Average:", round(self.calculate_average(), 2))
+
+
+# Milestone 4
+class UndergraduateStudent(Student):
+    def __init__(self, name, student_id, major):
+        super().__init__(name, student_id)
+        self.major = major
+
+    def display_info(self):
+        print("--- Undergraduate Student ---")
+        super().display_info()
+        print("Major:", self.major)
+
+
+class GraduateStudent(Student):
+    def __init__(self, name, student_id, program_title):
+        super().__init__(name, student_id)
+        self.program_title = program_title
+
+    def display_info(self):
+        print("--- Graduate Student ---")
+        super().display_info()
+        print("Program:", self.program_title)
+
+
+# Milestone 6
+def grades_sort(students):
+    n = len(students)
+    for i in range(n - 1):
+        for j in range(n - 1 - i):
+            if students[j].calculate_average() > students[j + 1].calculate_average():
+                students[j], students[j + 1] = students[j + 1], students[j]
+    return students
+
+
+s1 = UndergraduateStudent("Ahmed", 101, "Computer Science")
+s1.add_grades(80)
+s1.add_grades(70)
+s1.add_grades(90)
+
+s2 = GraduateStudent("Sara", 102, "MSc Data Science")
+s2.add_grades(60)
+s2.add_grades(65)
+s2.add_grades(70)
+
+s3 = UndergraduateStudent("Omar", 103, "Engineering")
+s3.add_grades(90)
+s3.add_grades(95)
+s3.add_grades(85)
+
+s4 = GraduateStudent("Mona", 104, "MBA")
+s4.add_grades(85)
+s4.add_grades(75)
+s4.add_grades(80)
+
+students = [s1, s2, s3, s4]
+sorted_students = grades_sort(students)
+
+for student in sorted_students:
+    student.display_info()
+    print()
+
+print(grades_sort([]))
+print(len(grades_sort([s1])))
