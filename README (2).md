@@ -13,15 +13,14 @@
 2. [Objectives](#objectives)
 3. [Features](#features)
 4. [Requirements](#requirements)
-5. [Repository Structure](#repository-structure)
-6. [System Description](#system-description)
-7. [Code Breakdown](#code-breakdown)
-8. [Installation](#installation)
-9. [Usage](#usage)
-10. [Testing](#testing)
-11. [Deployment on Raspberry Pi](#deployment-on-raspberry-pi)
-12. [Development Process (Version Control)](#development-process-version-control)
-13. [Declaration of AI Use](#declaration-of-ai-use)
+5. [System Description](#system-description)
+6. [Code Breakdown](#code-breakdown)
+7. [Installation](#installation)
+8. [Usage](#usage)
+9. [Testing](#testing)
+10. [Deployment on Raspberry Pi](#deployment-on-raspberry-pi)
+11. [Development Process (Version Control)](#development-process-version-control)
+12. [Declaration of AI Use](#declaration-of-ai-use)
 
 ---
 
@@ -64,9 +63,55 @@ The Student Grade Management System is a Python application that helps teachers 
 
 **Hardware (deployment)**
 
-- Raspberry Pi **[FILL IN: model]**
-- Operating system: **[FILL IN: e.g. Raspberry Pi OS]**
-- Keyboard, monitor, and network connection (or SSH access)
+## Deployment on Raspberry Pi
+
+> **Note:** This project was tested in a simulated environment, not on physical Raspberry Pi hardware. The steps below explain how to deploy and run it on a real Raspberry Pi.
+
+**What you need**
+- A Raspberry Pi (any model that runs Raspberry Pi OS)
+- A microSD card with Raspberry Pi OS installed
+- A power supply
+- A monitor and keyboard, or SSH access from another computer
+- An internet connection
+
+**Steps**
+
+1. **Set up the Pi.** Install Raspberry Pi OS on the microSD card (using Raspberry Pi Imager), insert it, power on the Pi, and connect it to the network.
+2. **Open a terminal** on the Pi, or connect from another computer using SSH:
+   ```bash
+   ssh <username>@<pi-ip-address>
+   ```
+3. **Check that Python and Git are installed:**
+   ```bash
+   python3 --version
+   git --version
+   ```
+   If either is missing, install them:
+   ```bash
+   sudo apt update
+   sudo apt install python3 git -y
+   ```
+4. **Download the project:**
+   ```bash
+   git clone https://github.com/ayae2608-blip/Milestones.git
+   cd Milestones
+   ```
+5. **Run the application:**
+   ```bash
+   python3 main.py
+   ```
+6. **Verify that it works.** In the menu, check each of these:
+   - Add a student (option 1)
+   - Enter grades (option 2)
+   - Save records (option 5)
+   - Exit (option 0), run the program again, and retrieve records (option 6). The saved student should appear.
+7. **Run the tests:**
+   ```bash
+   python3 -m unittest main.py
+   ```
+   The output should show `Ran 5 tests` and `OK`.
+
+Saved records are stored in `students.txt` in the project folder, so always run the program from that folder.
 
 ## Repository Structure
 
@@ -247,4 +292,4 @@ The project was developed in milestones, and the code was committed to GitHub af
 
 ## Declaration of AI Use
 
-I declare that Generative AI was used to support [state purpose, e.g. brainstorming, language improvement, or document structure]. The use of AI-generated content did not exceed 40% of the submitted work. I have independently reviewed and verified all technical content, sources, references, calculations, engineering decisions, and submitted work.
+I declare that Generative AI was used to support [state purpose,and to state what the exact steps to be applied on a real Raspberry Pi so that the online Linux online simulator was used and to ensure the code logic is proper]. The use of AI-generated content did not exceed 40% of the submitted work. I have independently reviewed and verified all technical content, sources, references, calculations, engineering decisions, and submitted work.
