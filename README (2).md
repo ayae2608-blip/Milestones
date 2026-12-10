@@ -205,7 +205,7 @@ The system follows an object-oriented design with one base class and two subclas
 **Example session**
 
 ```
-<img width="1084" height="677" alt="Displayed Info" src="https://github.com/user-attachments/assets/b2dac798-799b-4298-b389-0f0096d5e11b" />
+<img width="1084" height="677" alt=" Displayed Info " src="https://github.com/user-attachments/assets/b2dac798-799b-4298-b389-0f0096d5e11b" />
 
 ```
 Here when the editor choses to add a student the program first asks whether this student is Grad or Undergrad and then name and Id are inserted, grades are then added according the student id the program calculates avarage and shows all students data when display info is pressed. 
