@@ -171,7 +171,7 @@ The system follows an object-oriented design with one base class and two subclas
 2. Clone the repository:
    
    ```bash
-   git clone https://github.com/[FILL IN: your-username]/[FILL IN: repo-name].git
+   git clone https://github.com/[Aya Abdelhady]/[Milestones].git
    ```
 
 3. Move into the project folder:
@@ -211,7 +211,7 @@ Here when the editor chooses to add a student the program first asks whether thi
 
  <img width="556" height="941" alt="image" src="https://github.com/user-attachments/assets/4d9dfcd5-903f-49f8-a012-0e18158faa54" />
 
- and here the `Grades_sort(students)`  and `save_students(students, filename)` were tested
+ and here the `Grades_sort(students)`  and `save_students(students, filename)` were tested showing that it correctly ordered the students according to their average grade and then ALL of the students were saved to the file
 `
 
 ## Testing
@@ -285,7 +285,7 @@ These steps take a fresh Raspberry Pi to a working application.
 
 ## Development Process (Version Control)
 
-The project was developed in milestones, and the code was committed to GitHub as 2 important files ; the first one is main.py that holds all the code of the program and student test file to test all the 6 tests as previously mentioned. The commit history shows how the system was built step by step.
+The project was developed in milestones, and the code was committed to GitHub as 2 important files ; the first one is main.py that holds all the code of the program and student test file to test all the 5 tests as previously mentioned and the milestone codes seperately. The commit history shows how the system was built step by step.
 
 ## Declaration of AI Use
 
