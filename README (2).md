@@ -1,0 +1,247 @@
+# Student Grade Management System
+
+**Module:** KH4001ENG Engineering Programming and Applications
+**Author:** Aya Hasan (Student ID: 202600097)
+**School:** School of Engineering, The Knowledge Hub Universities (Coventry University)
+**Language:** Python 3
+
+---
+
+## Table of Contents
+
+1. [Project Description](#project-description)
+2. [Objectives](#objectives)
+3. [Features](#features)
+4. [Requirements](#requirements)
+5. [Repository Structure](#repository-structure)
+6. [System Description](#system-description)
+7. [Code Breakdown](#code-breakdown)
+8. [Installation](#installation)
+9. [Usage](#usage)
+10. [Testing](#testing)
+11. [Deployment on Raspberry Pi](#deployment-on-raspberry-pi)
+12. [Development Process (Version Control)](#development-process-version-control)
+13. [Declaration of AI Use](#declaration-of-ai-use)
+
+---
+
+## Project Description
+
+The Student Grade Management System is a Python application that helps teachers manage student records. A teacher can add students, enter their grades, calculate averages and grade results, sort students by performance, and save and retrieve records from a file. The system is built with object-oriented programming and is deployed on a Raspberry Pi and once its ran the below options will be shown.
+
+
+
+## Objectives
+
+- Manage student records (name, ID, grades, and student type).
+- Enter and process grades, accepting only valid values from 0 to 100.
+- Calculate each student's average grade and final grade.
+- Store and retrieve data using a text file, handling errors safely.
+- Apply software development practices: object-oriented programming, testing, version control, documentation, and deployment.
+
+## Features
+
+- Add undergraduate and graduate students.
+- Enter and validate grades (0-100).
+- Calculate the average grade and the grade for each student.
+- Display student information, with a different display for each student type.
+- Sort students in ascending order of average grade.
+- Save records to a text file and read them back.
+- Safe handling of a missing file, invalid grades, and students with no grades.
+- Automated test cases.
+- Runs on a Raspberry Pi.
+
+## Requirements
+
+**Software**
+
+- Python **[FILL IN: version, e.g. 3.11]**
+- Git
+- **[FILL IN: libraries, or "No external libraries (standard library only)"]**
+
+**Hardware (deployment)**
+
+- Raspberry Pi **[FILL IN: model]**
+- Operating system: **[FILL IN: e.g. Raspberry Pi OS]**
+- Keyboard, monitor, and network connection (or SSH access)
+
+## Repository Structure
+
+```
+student-grade-management-system/
+├── main.py
+├── students.txt
+└── README.md
+```
+
+## System Description
+
+The system follows an object-oriented design with one base class and two subclasses.
+
+- `Student` is the base class that holds the data and behaviour common to all students.
+- `UndergraduateStudent` and `GraduateStudent` inherit from `Student` and add their own attribute and their own version of `display_info()`.
+- A sorting method orders students by average grade.
+- File methods save student records to a text file and read them back.
+- The user interface lets a teacher add a student, enter grades, save records, and retrieve records.
+
+**Data flow:** the teacher enters data in the interface, the data is stored in `Student` objects, the objects can be processed (average, grade, sort), and the records are saved to or loaded from the text file.
+
+## Code Breakdown
+
+### `Student` (base class)
+
+| Member                | Description                                                |
+| --------------------- | ---------------------------------------------------------- |
+| `name`                | The student's name                                         |
+| `student_id`          | The student's ID                                           |
+| `__grades`            | Private list of grades (accessed only through methods)     |
+| `get_grades()`        | Returns the student's grades                               |
+| `add_grades(grade)`   | Adds a grade after validating that it is between 0 and 100 |
+| `calculate_average()` | Returns the average of the grades                          |
+| `calculate_grade()`   | Returns the grade based on the average                     |
+| `display_info()`      | Displays the student's information                         |
+
+### `UndergraduateStudent(Student)`
+
+- Adds the attribute `major`.
+- Overrides `display_info()` to show the major.
+
+### `GraduateStudent(Student)`
+
+- Adds the attribute `program_title`.
+- Overrides `display_info()` to show the program title.
+
+### Other functions
+
+| Function                            | Description                                                                  |
+| ----------------------------------- | ---------------------------------------------------------------------------- |
+| `Grades_sort(students)`             | Sorts students ascending by average grade                                    |
+| `save_students(students, filename)` | Writes student records to a text file; the file is closed properly           |
+| `read_students(filename)`           | Reads student records from a file; returns safely if the file does not exist |
+
+**[FILL IN]** Adjust names, parameters, and the grading scale (for example, A/B/C boundaries) to match your actual code.
+
+## Installation
+
+1. Install Python 3 and Git (on a Raspberry Pi they are usually pre-installed; check with `python3 --version` and `git --version`).
+
+2. Clone the repository:
+   
+   ```bash
+   git clone https://github.com/[FILL IN: your-username]/[FILL IN: repo-name].git
+   ```
+
+3. Move into the project folder:
+   
+   ```bash
+   cd [FILL IN: repo-name]
+   ```
+
+4. Install dependencies (skip if there are none):
+   
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+## Usage
+
+1. Run the program:
+   
+   ```bash
+   python3 main.py
+   ```
+
+2. Use the menu to:
+   
+   - **Add a student:** enter the name, ID, and student type (and major or program title).
+   - **Enter grades:** choose a student and enter grades between 0 and 100.
+   - **Save records:** writes all students to `students.txt`.
+   - **Retrieve records:** loads students from `students.txt`.
+   - **Display and sort:** shows student information and the ranking by average.
+
+**Example session**
+
+```
+[FILL IN: paste a short sample of your program's real output here]
+```
+
+**[FILL IN]** Add screenshots of the program running, for example: `![Main menu](screenshots/menu.png)`
+
+## Testing
+
+Run the tests with:
+
+```bash
+python3 -m unittest main.py
+```
+
+| #   | Test case                             | Expected result                                                                   |
+| --- | ------------------------------------- | --------------------------------------------------------------------------------- |
+| 1   | Student with valid grades             | The correct average is calculated                                                 |
+| 2   | Invalid grades (below 0 or above 100) | The grade is rejected                                                             |
+| 3   | Student with no grades                | Handled correctly with no crash (for example, an average of 0 or a clear message) |
+| 4   | File containing student information   | Records are read correctly                                                        |
+| 5   | Missing file                          | The program does not crash and shows a clear message                              |
+
+**Results:** **[FILL IN: e.g. "All 5 tests passed"]**
+
+**[FILL IN]** Add a screenshot of the test output.
+
+## Deployment on Raspberry Pi
+
+These steps take a fresh Raspberry Pi to a working application.
+
+1. **Prepare the Pi.** Power it on, connect to the network, and open a terminal (or connect through SSH: `ssh pi@<ip-address>`).
+
+2. **Check Python and Git.**
+   
+   ```bash
+   python3 --version
+   git --version
+   ```
+   
+   If Git is missing: `sudo apt update && sudo apt install git -y`
+
+3. **Get the code.**
+   
+   ```bash
+   git clone https://github.com/[FILL IN: your-username]/[FILL IN: repo-name].git
+   cd [FILL IN: repo-name]
+   ```
+
+4. **Install dependencies** (skip if none).
+   
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+5. **Run the application.**
+   
+   ```bash
+   python3 main.py
+   ```
+
+6. **Verify that it works.** Check each of these:
+   
+   - Add a student
+   - Enter grades
+   - Save records
+   - Close and reopen the program, then retrieve records
+
+7. **Run the tests on the Pi.**
+   
+   ```bash
+   python3 -m unittest main.py
+   ```
+
+**[FILL IN]** Add a photo or screenshot of the application running on the Raspberry Pi.
+
+**[FILL IN: optional]** Note any problems you hit on the Pi and how you fixed them.
+
+## Development Process (Version Control)
+
+The project was developed in milestones, and the code was committed to GitHub after each milestone. The commit history shows how the system was built step by step.
+
+## Declaration of AI Use
+
+I declare that Generative AI was used to support [state purpose, e.g. brainstorming, language improvement, or document structure]. The use of AI-generated content did not exceed 40% of the submitted work. I have independently reviewed and verified all technical content, sources, references, calculations, engineering decisions, and submitted work.
