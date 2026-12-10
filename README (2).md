@@ -5,7 +5,7 @@
 **School:** School of Engineering, The Knowledge Hub Universities (Coventry University)
 **Language:** Python 3
 **Repo link:** https://github.com/ayae2608-blip/Milestones
-**What the repo is including:** main.py with the final code with no inputs, test_student to use the unittest easily and the milestones for ferther review.
+**What the repo is including:** main.py with the final code with no inputs, test_student to use the unittest easily and the milestones for further review.
 
 
 ---
